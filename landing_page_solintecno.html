@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SOLINTECNO | Software, Automatización e IA</title>
+  <link rel="icon" type="image/svg+xml" href="Icono 3.svg" />
+  <style>
+    :root {
+      --azul: #123A5D;
+      --turquesa: #5FA6B6;
+      --carbon: #111E20;
+      --blanco: #FFFFFF;
+      --suave: #F3F8FA;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: Inter, Montserrat, Arial, sans-serif; color: var(--carbon); background: var(--suave); }
+    header { position: sticky; top: 0; z-index: 10; background: rgba(255,255,255,.92); backdrop-filter: blur(14px); border-bottom: 1px solid rgba(18,58,93,.10); }
+    .nav { width: min(1120px, 92%); margin: auto; height: 76px; display: flex; align-items: center; justify-content: space-between; }
+    .logo { width: 176px; height: auto; }
+    .nav a { color: var(--azul); text-decoration: none; font-weight: 700; margin-left: 24px; }
+    .btn { display: inline-flex; align-items: center; gap: 10px; padding: 14px 22px; border-radius: 999px; background: var(--azul); color: white; text-decoration: none; font-weight: 800; box-shadow: 0 16px 30px rgba(18,58,93,.18); }
+    .btn.secondary { background: white; color: var(--azul); border: 1px solid rgba(18,58,93,.14); box-shadow: none; }
+    main { overflow: hidden; }
+    .hero { width: min(1120px, 92%); margin: 0 auto; min-height: 670px; display: grid; grid-template-columns: 1.05fr .95fr; gap: 48px; align-items: center; }
+    .eyebrow { color: var(--turquesa); font-weight: 900; letter-spacing: .14em; text-transform: uppercase; font-size: 13px; }
+    h1 { color: var(--azul); font-size: clamp(44px, 7vw, 78px); line-height: .96; margin: 18px 0; letter-spacing: -0.06em; }
+    .lead { font-size: 19px; line-height: 1.7; max-width: 620px; color: #33494f; }
+    .hero-actions { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 34px; }
+    .visual { position: relative; min-height: 470px; border-radius: 40px; background: radial-gradient(circle at 20% 10%, var(--turquesa), transparent 36%), linear-gradient(145deg, var(--azul), #0c273f); box-shadow: 0 34px 80px rgba(18,58,93,.30); padding: 42px; color: white; }
+    .visual .mark { width: 240px; margin-bottom: 70px; }
+    .panel { position: absolute; right: 32px; bottom: 32px; left: 32px; background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.20); border-radius: 26px; padding: 24px; backdrop-filter: blur(16px); }
+    .panel h3 { margin: 0 0 10px; font-size: 24px; }
+    .metric-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 20px; }
+    .metric { background: white; border-radius: 22px; padding: 24px; border: 1px solid rgba(18,58,93,.08); }
+    .metric strong { color: var(--azul); font-size: 32px; display: block; }
+    section { width: min(1120px, 92%); margin: 0 auto 96px; }
+    .section-title { max-width: 760px; }
+    h2 { color: var(--azul); font-size: clamp(32px, 5vw, 50px); line-height: 1; letter-spacing: -0.04em; margin: 0 0 18px; }
+    .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 34px; }
+    .card { background: white; border: 1px solid rgba(18,58,93,.08); border-radius: 28px; padding: 28px; min-height: 220px; }
+    .card img { width: 46px; height: 46px; margin-bottom: 20px; }
+    .card h3 { color: var(--azul); margin: 0 0 10px; font-size: 22px; }
+    .card p { line-height: 1.65; color: #40555b; }
+    .cta { background: var(--azul); border-radius: 38px; padding: 52px; display: grid; grid-template-columns: 1fr auto; gap: 30px; align-items: center; color: white; }
+    .cta h2 { color: white; }
+    footer { background: var(--carbon); color: white; padding: 34px 0; }
+    footer .inner { width: min(1120px, 92%); margin: auto; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    footer img { width: 160px; }
+    @media (max-width: 850px) { .hero, .cta { grid-template-columns: 1fr; } .cards, .metric-grid { grid-template-columns: 1fr; } .nav nav { display: none; } .visual { min-height: 420px; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav">
+      <img class="logo" src="Isotipo.svg" alt="SOLINTECNO" />
+      <nav>
+        <a href="#servicios">Servicios</a>
+        <a href="#metodo">Método</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero">
+      <div>
+        <div class="eyebrow">Software · Automatización · IA</div>
+        <h1>Tecnología para operar mejor.</h1>
+        <p class="lead">Diseñamos soluciones digitales que conectan procesos, automatizan tareas críticas y convierten datos en decisiones claras para empresas que quieren escalar con orden.</p>
+        <div class="hero-actions">
+          <a class="btn" href="#contacto">Solicitar diagnóstico</a>
+          <a class="btn secondary" href="#servicios">Ver soluciones</a>
+        </div>
+      </div>
+      <div class="visual" aria-label="Representación visual de automatización e IA">
+        <img class="mark" src="Isotipo negativo.svg" alt="SOLINTECNO" />
+        <div class="panel">
+          <h3>Integración inteligente</h3>
+          <p>Procesos conectados, datos ordenados y herramientas listas para crecer.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="metric-grid" aria-label="Indicadores de propuesta">
+      <div class="metric"><strong>01</strong>Diagnóstico de procesos</div>
+      <div class="metric"><strong>02</strong>Diseño de solución</div>
+      <div class="metric"><strong>03</strong>Implementación asistida</div>
+    </section>
+
+    <section id="servicios">
+      <div class="section-title">
+        <h2>Soluciones para equipos que necesitan avanzar.</h2>
+        <p class="lead">Un sistema visual sencillo, directo y confiable acompaña una propuesta centrada en productividad, eficiencia y acompañamiento técnico.</p>
+      </div>
+      <div class="cards">
+        <article class="card"><img src="Icono.svg" alt="Icono software"><h3>Software a medida</h3><p>Aplicaciones y plataformas adaptadas a flujos reales de trabajo, con interfaces claras y escalables.</p></article>
+        <article class="card"><img src="Icono 2.svg" alt="Icono automatización"><h3>Automatización</h3><p>Reducción de tareas manuales, integración de herramientas y control operativo más eficiente.</p></article>
+        <article class="card"><img src="Icono 3.svg" alt="Icono inteligencia artificial"><h3>IA aplicada</h3><p>Modelos, asistentes y análisis de datos pensados para mejorar decisiones y tiempos de respuesta.</p></article>
+      </div>
+    </section>
+
+    <section id="metodo" class="cta">
+      <div>
+        <h2>Convirtamos procesos complejos en sistemas simples.</h2>
+        <p>Agenda una revisión inicial para identificar oportunidades de automatización y tecnología aplicada.</p>
+      </div>
+      <a class="btn secondary" href="mailto:contacto@solintecno.com">contacto@solintecno.com</a>
+    </section>
+  </main>
+  <footer id="contacto">
+    <div class="inner">
+      <img src="Isotipo negativo.svg" alt="SOLINTECNO" />
+      <span>© 2026 SOLINTECNO. Software, Automatización e IA.</span>
+    </div>
+  </footer>
+</body>
+</html>
